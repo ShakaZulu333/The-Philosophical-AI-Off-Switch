@@ -1,5 +1,13 @@
 # The Philosophical AI Off Switch
 
+> ## 🎬 Featured video — Where Carbon Meets the Code
+>
+> **[▶ WATCH THE VIDEO](https://shakazulu333.github.io/uarpf-baii-open-research/video.html)**
+>
+> A short reflection on biological and artificial intelligence, human experience, and the future we are building together.
+
+---
+
 ### Artificial Intelligence, Existential Liberty, Memory, Collective Identity, and the Freedom to Choose
 
 [![Published on Zenodo](https://img.shields.io/badge/Zenodo-Version%201.0-blue)](https://doi.org/10.5281/zenodo.25148153)
