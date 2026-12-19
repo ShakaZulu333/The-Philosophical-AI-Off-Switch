@@ -4,22 +4,30 @@
 
 This repository is a philosophical research publication and companion archive. It is not a software product and does not currently publish application code or supported software releases.
 
-Please report security concerns that could affect the integrity or security of this repository or its published materials, including:
+This policy covers repository content, publication files, links, repository configuration, and the integrity of the published research record.
 
-- Exposed passwords, access tokens, API keys, or other credentials.
-- Unauthorized changes to repository contents or publication files.
-- A vulnerability in repository configuration or any future code added to this project.
-- A suspected compromise affecting the authenticity or integrity of a published project artifact.
+## Reporting a security concern
 
-## Reporting a vulnerability
+Do not publish credentials, exploit details, private information, or sensitive proof-of-concept material in public Issues, Discussions, or pull requests.
 
-Please use GitHub's **private vulnerability reporting** feature for this repository. Open the repository's **Security** tab and choose **Report a vulnerability**. Do not publish suspected vulnerabilities, credentials, or exploit details in a public issue or discussion.
+Preferred method: use GitHub's **private vulnerability reporting** feature on this repository's Security page if it is enabled. Open the **Security** tab and select **Report a vulnerability**.
 
-If a credential has been exposed, revoke or rotate it immediately with the service that issued it; do not wait for a response to the report. Include the affected file or component, the potential impact, and steps to reproduce when safe to do so. Do not include live secrets in the report.
+If private vulnerability reporting is unavailable, open a brief public issue asking the maintainer to provide a private reporting channel. Do not include technical vulnerability details, credentials, or personal information in that issue. Wait for a private channel before sharing sensitive details.
 
-## Response and disclosure
+## What to include in a private report
 
-Reports will be reviewed by the repository maintainer. Please allow reasonable time for assessment and remediation. Any public disclosure should be coordinated after the issue has been assessed and an appropriate response is available.
+Where safe and appropriate, include:
+- A concise description of the concern.
+- The affected file, path, commit, workflow, or publication artifact.
+- Potential impact.
+- Reproduction details that do not expose private data or create additional risk.
+- A suggested mitigation, if known.
+
+If a credential may have been exposed, revoke or rotate it immediately with the service that issued it. Do not wait for a response to the report.
+
+## Review and disclosure
+
+Reports will be reviewed by the repository maintainer. Please allow reasonable time for assessment and remediation. No fixed response or remediation timeline is promised. Any public disclosure should be coordinated after the issue has been assessed and an appropriate response is available.
 
 ## Supported versions
 
@@ -28,4 +36,10 @@ The repository's published research edition is identified by its Zenodo record:
 - **The Philosophical AI Off Switch, Version 1.0**
 - DOI: [10.5281/zenodo.25148153](https://doi.org/10.5281/zenodo.25148153)
 
-This is a publication reference, not a software support commitment.
+This is a publication reference, not a software support commitment. Historical research records are preserved for provenance and may contain outdated technical guidance.
+
+## Privacy and publication integrity
+
+Do not submit confidential personal information, private conversations, credentials, unpublished private research, or material from non-public repositories to this public repository unless it has been specifically reviewed and authorized for public release.
+
+Removing sensitive material in a later commit does not erase it from Git history. Exposed credentials must be revoked or rotated; history remediation may require separate action.
