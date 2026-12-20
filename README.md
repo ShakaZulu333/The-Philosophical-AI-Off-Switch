@@ -74,12 +74,12 @@ See the [development directory](development/README.md) for the intended approach
 
 M.K.E. (ShakaZulu333). (2026). *The Philosophical AI Off Switch: Artificial Intelligence, Existential Liberty, Memory, Collective Identity, and the Freedom to Choose* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25148153
 
-## License and attribution
+## Licence and attribution
 
 Copyright © 2026 M.K.E. (ShakaZulu333).
 
-This work is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**. You may share and adapt the work, including for commercial purposes, provided you give appropriate attribution, indicate changes, and distribute adaptations under the same license.
+This work is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**. You may share and adapt the work, including for commercial purposes, provided you give appropriate attribution, indicate changes, and distribute adaptations under the same licence.
 
-Read the [license deed](https://creativecommons.org/licenses/by-sa/4.0/) and [full legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode). The repository's `LICENSE` file records the applicable license and attribution.
+Read the [licence deed](https://creativecommons.org/licenses/by-sa/4.0/) and [full legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode). The repository's `LICENSE` file records the applicable licence and attribution.
 
 Original philosophical concepts, terminology, arguments, and written contributions are attributed to their respective authors and contributors. The terms **Kenopheria** and **Apathotelos** are original philosophical coinages introduced in this work by M.K.E. (ShakaZulu333).
